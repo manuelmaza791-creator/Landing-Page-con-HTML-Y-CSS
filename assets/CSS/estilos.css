@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    padding: 20px 50px 20px 20px;
+    background-image: url(../image/banner1.jpg);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: cover;
+    box-sizing: border-box;
+    background-image: 250px;
+}
+
+body {
+    background-color: #bce9a3ff;
+}
+
+.header-texto {
+    position: absolute;
+    top: 30%;
+    left: 20px;
+    transform: translateY (-50%);
+    text-align: left;
+    width: 500px;
+}
+
+
+.header h1 {
+    margin: 0 0 10px 0;
+    font-size: 4em;
+    padding: 0 0 0 90px;
+    color: #003366;
+}
+
+.header p {
+    margin: 0;
+    padding: 0 0 0 110px;
+   font-size: 1.4em;
+   color: #f70606ff;
+}
+
+main {
+    margin: 10px;
+}
+
+.imagenes img {
+    width: 400px;
+    height: 300px;
+    background-position: center;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10 px;
+    -o-border-radius: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.imagenes td {
+    padding: 10px 60px 10px 60px;
+ 
+}
+
+.imagenes tr {
+    padding: 20px 10px 30px 10px;
+}
+
+.imagenes p {
+    text-align: justify;
+    padding: 10px;
+}
+
+.imagenes h2 {
+    padding: 10px;
+    text-align: center;
+}
+
+.imagenes h3 {
+    padding: 5px 10px;
+}
+.imagenes li {
+    text-align: justify;
+    padding: 5px 10px;
+    list-style-position: inside;
+}
+
+.imagenes ul { 
+    text-align: right;
+}
+
+.imagenes nav {
+    padding: 20px 10px;
+    font-size: 20px;
+}
+
+.link {
+    padding: 10px;
+    margin: 10px 10px 10px 70px;
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+#footer p {
+    width: 100%;
+    background-color: #008000;
+    color: orange;
+    text-align: center;
+    padding: 15px;
+}
